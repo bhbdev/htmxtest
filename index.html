@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML ROCKS</title>
+</head>
+<body>
+    
+
+<h1>HTML ROCKS</h1>
+
+<p>This is a simple HTML page that demonstrates the use of HTMX for dynamic content loading.</p>
+
+<button hx-get="/test.html" hx-target="#content" hx-swap="innerHTML">Load More Content</button>
+
+<div id="content"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.6/dist/htmx.min.js" integrity="sha384-Akqfrbj/HpNVo8k11SXBb6TlBWmXXlYQrCSqEWmyKJe+hDm3Z/B2WVG4smwBkRVm" crossorigin="anonymous"></script>
+</body>
+</html>
