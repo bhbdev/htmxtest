@@ -1,3 +1,12 @@
-<div id="content">
-    <p>This is the additional content loaded via HTMX!</p>
+<div id="main" hx-swap-oob="outerHTML">
+    <p>This is the main content loaded via HTMX!</p>
+</div>
+
+
+<div id="sidebar" hx-swap-oob="outerHTML">
+    <a href="pages/page1.html" hx-get="pages/page1.html" hx-target="#main" hx-swap="none" hx-boost>Page 1</a>
+    <a href="pages/page2.html" hx-get="pages/page2.html" hx-target="#main" hx-swap="none" hx-boost>Page 2</a>
+    <a href="pages/page3.html" hx-get="pages/page3.html" hx-target="#main" hx-swap="none" hx-boost>Page 3</a>
+    <a href="pages/page4.html" hx-get="pages/page4.html" hx-target="#main" hx-swap="none" hx-boost>Page 4</a>
+    <a href="pages/page5.html" hx-get="pages/page5.html" hx-target="#main" hx-swap="none" hx-boost>Page 5</a>
 </div>

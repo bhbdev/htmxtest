@@ -3,7 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="htmx-config" content='{"selfRequestsOnly": false}' />
+    <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.6/dist/htmx.min.js" integrity="sha384-Akqfrbj/HpNVo8k11SXBb6TlBWmXXlYQrCSqEWmyKJe+hDm3Z/B2WVG4smwBkRVm" crossorigin="anonymous"></script>
     <title>HTML ROCKS</title>
+    <style>
+        .container {
+            display: flex;
+            width: 100%;
+            border-top: 1px solid #ccc;
+            margin: 1rem 0 0;
+        }
+        #sidebar {
+            width: 200px;
+            border-right: 1px solid #ccc;
+            padding-right: 10px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.5rem;
+        }
+        #main {
+            flex: 1;
+            padding-left: 10px;
+        }
+    </style>
 </head>
 <body>
     
@@ -12,10 +34,12 @@
 
 <p>This is a simple HTML page that demonstrates the use of HTMX for dynamic content loading.</p>
 
-<button hx-get="/test.html" hx-target="#content" hx-swap="innerHTML">Load More Content</button>
+<button hx-get="test.html" hx-swap="none">Load Sidebar and Main Content</button>
 
-<div id="content"></div>
+<div class="container">
+    <div id="sidebar"></div>
+    <div id="main"></div>
+</div>
 
-<script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.6/dist/htmx.min.js" integrity="sha384-Akqfrbj/HpNVo8k11SXBb6TlBWmXXlYQrCSqEWmyKJe+hDm3Z/B2WVG4smwBkRVm" crossorigin="anonymous"></script>
 </body>
 </html>
